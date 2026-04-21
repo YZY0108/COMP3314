@@ -1,0 +1,44 @@
+# ====== 超大数据集（19GB，禁止上传） ======
+hku-comp3314-2026-spring-challenge/
+
+# ====== 中间产物：打包上传到服务器的 zip ======
+upload_to_autodl.zip
+upload_to_autodl_v2.zip
+
+# ====== 其他常见忽略 ======
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# 日志 & 临时文件
+*.log
+*.tmp
+
+# 大模型/数据文件（防止误传）
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.parquet
+*.pkl
+
+# 如需保留小的 pkl，请显式 !whitelist
